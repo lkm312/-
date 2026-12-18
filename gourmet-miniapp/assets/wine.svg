@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <defs><linearGradient id="g" x2=".2" y2="1"><stop stop-color="#6f7580"/><stop offset="1" stop-color="#b0a897"/></linearGradient></defs>
+  <rect width="600" height="450" fill="url(#g)"/>
+  <ellipse cx="300" cy="388" rx="130" ry="24" fill="#3d3a33" opacity=".35"/>
+  <path d="M255 50h90l-12 110c-4 34 34 57 34 126 0 76-28 112-67 112s-67-36-67-112c0-69 38-92 34-126Z" fill="#24211d" stroke="#5d4c3d" stroke-width="8"/>
+  <rect x="260" y="48" width="80" height="28" rx="5" fill="#a98c59"/>
+  <rect x="242" y="205" width="116" height="145" rx="3" fill="#e0d6bf"/>
+  <text x="300" y="250" text-anchor="middle" fill="#3b352b" font-family="serif" font-size="18">AURELIS</text>
+  <text x="300" y="280" text-anchor="middle" fill="#75684d" font-family="serif" font-size="12">TUSCANY</text>
+</svg>
